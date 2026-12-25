@@ -1,0 +1,169 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>CheckGroupBox Control · César De Souza</title><meta name=description content="César De Souza – Sharing knowledge efficiently. Machine learning, statistics, computer vision and programming, 2008–2020."><style>:root{--ink:#1a1a1a;--muted:#6b6b6b;--rule:#e3e0da;--accent:#8a4b0f;--code-bg:#f6f4ef;--page:#fffdf9}*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font-family:Georgia,iowan old style,times new roman,serif;font-size:19px;line-height:1.75}.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}nav.topbar{background:#000;font-family:system-ui,-apple-system,segoe ui,sans-serif;font-size:.82rem;text-transform:uppercase;letter-spacing:.1em}nav.topbar .bar-inner{max-width:76rem;margin:0 auto;padding:.65rem 1.25rem;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}nav.topbar a{color:#fff;text-decoration:none}nav.topbar a:hover{text-decoration:underline}nav.topbar .nav-plain{color:#bbb}.header-carousel{position:relative;background:#000;line-height:0}.header-carousel .header-slide{display:none}.header-carousel .header-slide.active{display:block}.header-carousel .header-slide img{width:100%;height:auto;display:block}.header-carousel[data-count]:not([data-count="1"]) .header-slide{display:block;position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}.header-carousel[data-count]:not([data-count="1"]) .header-slide:first-child{position:relative}.header-carousel[data-count]:not([data-count="1"]) .header-slide.active{opacity:1}header.masthead{border-bottom:3px double var(--rule);padding:2.2rem 0 1.4rem;margin-bottom:2.4rem}header.masthead .site-title{font-size:2.1rem;line-height:1.15;margin:0;font-weight:700;letter-spacing:.01em}header.masthead .site-title a{color:var(--ink);text-decoration:none}header.masthead .tagline{color:var(--muted);font-style:italic;margin:.35rem 0 0;font-size:1.05rem}nav.main{margin-top:1rem;font-family:system-ui,-apple-system,segoe ui,sans-serif;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}nav.main a{color:var(--accent);text-decoration:none;margin-right:1.2rem}nav.main a:hover{text-decoration:underline}h1,h2,h3,h4{line-height:1.25;font-weight:700}article h1{font-size:2rem;margin:.2rem 0 .4rem}.post-meta{font-family:system-ui,-apple-system,segoe ui,sans-serif;font-size:.85rem;color:var(--muted);margin-bottom:1.6rem}.post-meta a{color:var(--accent);text-decoration:none}.post-meta a:hover{text-decoration:underline}article p{margin:0 0 1.35em}article img{max-width:100%;height:auto;display:block;margin:1.4em auto;border:1px solid var(--rule)}article a{color:var(--accent)}pre{background:var(--code-bg);border:1px solid var(--rule);border-radius:4px;padding:1rem 1.1rem;overflow-x:auto;font-size:.86rem;line-height:1.55}code{font-family:ui-monospace,sf mono,Menlo,Consolas,monospace;font-size:.88em}p code,li code{background:var(--code-bg);padding:.1em .3em;border-radius:3px}pre code{background:0 0;padding:0}blockquote{margin:1.4em 0;padding:.2em 1.1em;border-left:3px solid var(--rule);color:#444}table{border-collapse:collapse;margin:1.4em 0;font-size:.92rem;display:block;overflow-x:auto}th,td{border:1px solid var(--rule);padding:.4em .7em;text-align:left}ul,ol{margin:0 0 1.35em;padding-left:1.5em}li{margin-bottom:.35em}.post-list{list-style:none;padding:0;margin:0}.post-list li{margin:0 0 2.2rem;padding-bottom:2rem;border-bottom:1px solid var(--rule)}.post-list h2{font-size:1.45rem;margin:0 0 .25rem}.post-list h2 a{color:var(--ink);text-decoration:none}.post-list h2 a:hover{color:var(--accent)}.post-list .excerpt{color:#333;margin:.5rem 0 0}.post-list .readmore{font-family:system-ui,sans-serif;font-size:.85rem}.pager{font-family:system-ui,sans-serif;font-size:.9rem;margin:2rem 0}footer.colophon{border-top:3px double var(--rule);margin-top:3.5rem;padding:1.4rem 0 2.5rem;color:var(--muted);font-size:.9rem}.terms{font-family:system-ui,sans-serif;font-size:.9rem}.terms li{margin-bottom:.5em}</style><script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["$$","$$"],["\\[","\\]"]]}}</script><script async src=https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js></script></head><body><nav class=topbar><div class=bar-inner><a href=../../../>Home</a>
+<span class=nav-plain>Accord.NET Framework</span>
+<span class=nav-plain>Curriculum Vitae</span>
+<a href=../../../publications/>Publications</a></div></nav><div class=header-carousel data-count=11 aria-label="Header photo of the day"><div class="header-slide active"><img src=../../../img/header/cropped-20141102_155227.jpg alt="Alpine lake in the mountains around Grenoble — the original crsouza.com header (photo: César De Souza, 2 Nov 2014)"></div><div class=header-slide><img src=../../../img/header/20141102_155238.jpg alt="The same alpine lake minutes later — darker water, stronger reflections, dramatic sky (Chamrousse, 2 Nov 2014)" loading=lazy></div><div class=header-slide><img src=../../../img/header/20141102_155155.jpg alt="The lakeshore from the side — golden slope, pines, and two hikers seen from behind on the shore path (Chamrousse, 2 Nov 2014)" loading=lazy></div><div class=header-slide><img src=../../../img/header/20141102_144552.jpg alt="Layered blue Alpine ridgelines under contrail-streaked cirrus (above Chamrousse, 2 Nov 2014)" loading=lazy></div><div class=header-slide><img src=../../../img/header/20181112_140908.jpg alt="Autumn meadow and russet trees with the snow-capped Belledonne range behind (12 Nov 2018)" loading=lazy></div><div class=header-slide><img src=../../../img/header/20181112_140916.jpg alt="The same meadow under theatrical cloud light — copper beech and horses grazing in the distance (12 Nov 2018)" loading=lazy></div><div class=header-slide><img src=../../../img/header/IMG_20230503_134555_603.jpg alt="Spring meadow and oak with the same snowy range under a flawless blue sky (3 May 2023)" loading=lazy></div><div class=header-slide><img src=../../../img/header/IMG_20230218_220453_316.jpg alt="Paris at night from the Eiffel Tower — the Champ de Mars axis and a sea of city lights (18 Feb 2023)" loading=lazy></div><div class=header-slide><img src=../../../img/header/IMG_20191020_162621_534.jpg alt="The vermillion torii tunnel at Fushimi Inari, Kyoto (20 Oct 2019)" loading=lazy></div><div class=header-slide><img src=../../../img/header/20191206_091807.jpg alt="Fog avenue — bare winter trees dissolving into mist over a curving path, a château ghosting in the background (6 Dec 2019)" loading=lazy></div><div class=header-slide><img src=../../../img/header/20180529_143809.jpg alt="Two pinto horses grazing in a sunlit meadow, framed by leaves and fence posts (29 May 2018)" loading=lazy></div></div><script>(function(){var t,n,s,o,e=document.querySelectorAll(".header-carousel .header-slide");if(e.length<2)return;if(t=new Date,s=new Date(t.getFullYear(),0,0),o=Math.floor((t-s)/864e5),n=o%e.length,n===0)return;e[0].classList.remove("active"),e[n].classList.add("active")})()</script><div class=wrap><header class=masthead><p class=site-title><a href=../../../>César De Souza</a></p><p class=tagline>Sharing knowledge efficiently</p><nav class=main><a href=../../../categories/>Categories</a>
+<a href=../../../tags/>Tags</a>
+<a href=../../../search/>Search</a></nav></header><main><article><h1>CheckGroupBox Control</h1><p class=post-meta><time datetime=2008-09-11>September 11, 2008</time>
+· by César De Souza<br>Categories: <a href=../../../categories/articles/>Articles</a>, <a href=../../../categories/c/>C#</a>, <a href=../../../categories/dot-net/>dot-Net</a>, <a href=../../../categories/english/>English</a></p><p>Have you ever needed a GroupBox with a internal CheckBox for enabling/disabling its contents readily draggable from your Visual Studio Toolbox?</p><p><a href=../../../uploads/2008/09/checkgroupbox.png><img src=../../../uploads/2008/09/checkgroupbox-300x228.png alt></a></p><p>Well, making this control is rather simple, and, indeed, many people should have done it already. But not a lot of them decided it was worth sharing their code with others. So this post is aimed at the very very beginner to <a href=http://en.wikipedia.org/wiki/C_Sharp_programming_language>C#</a> and to <em><a href=http://msdn.microsoft.com/en-us/library/system.windows.forms.aspx>System.Windows.Forms</a></em>. But, if you are a newcomer to C# and just want its very best, I really advice you to take a look in <a href=http://en.wikipedia.org/wiki/Windows_Presentation_Foundation><em>Windows Presentation Foundation (WPF)</em></a> rather than in <a href=http://en.wikipedia.org/wiki/Windows_Forms><em>Windows.Forms</em></a>. <em>Forms</em> is better suited for lightweight or conventional applications needing a common interface, for those that can bear a lack of visual appeal in exchange for simplicity and fewer headaches with the user interface. Also if you plan to support older Windows versions or even other operating systems and architectures through <a href=http://en.wikipedia.org/wiki/Mono_(software)><em>Mono</em></a>, then I fear you have no option but to use <em>Windows.Forms</em>.</p><blockquote><p>using System;
+using System.Drawing;
+using System.ComponentModel;
+using System.Windows.Forms;</p><p>namespace cSouza.Utils.WinForms
+{</p><pre><code>/// &lt;summary&gt;
+///   Enumerates possible actions to be performed by a
+///   CheckGroupBox whenever its Check state changes.
+/// &lt;/summary&gt;
+public enum CheckGroupBoxCheckAction
+{
+    None, Enable, Disable,
+}
+
+/// &lt;summary&gt;
+///   Represents a Windows control that displays a frame around
+///   a group of controls with an optional caption and checkbox.
+/// &lt;/summary&gt;
+public class CheckGroupBox : System.Windows.Forms.GroupBox
+{
+
+    private CheckBox m_checkBox;
+    private bool m_contentsEnabled = true;
+    private CheckGroupBoxCheckAction m_checkAction =
+        CheckGroupBoxCheckAction.Enable;
+
+
+    /// &lt;summary&gt;
+    ///   Initializes a new instance of CheckGroupBox class.
+    /// &lt;/summary&gt;
+    public CheckGroupBox()
+    {
+        this.SuspendLayout();
+
+        this.m_checkBox = new CheckBox();
+        this.m_checkBox.AutoSize = true;
+        this.m_checkBox.Location = new Point(8, 0);
+        this.m_checkBox.Padding = new Padding(3, 0, 0, 0);
+        this.m_checkBox.Checked = true;
+        this.m_checkBox.TextAlign = ContentAlignment.MiddleLeft;
+        this.m_checkBox.CheckedChanged += new EventHandler(CheckBox_CheckedChanged);
+        this.Controls.Add(this.m_checkBox);
+
+        this.ResumeLayout(true);
+    }
+
+
+
+    #region Public Properties
+    /// &lt;summary&gt;
+    /// Gets or sets a value indicating whether the
+    /// CheckGroupBox is in the checked state.
+    /// &lt;/summary&gt;
+    [Category(&quot;Appearance&quot;)]
+    [DefaultValue(true)]
+    public bool Checked
+    {
+        get { return this.m_checkBox.Checked; }
+        set { this.m_checkBox.Checked = value; }
+    }
+
+    /// &lt;summary&gt;
+    /// Gets or sets a value indicating whether the controls
+    /// contained inside this container can respond to user
+    /// interaction.
+    /// &lt;/summary&gt;
+    [Category(&quot;Behavior&quot;)]
+    [DefaultValue(true)]
+    public bool ContentsEnabled
+    {
+        get { return this.m_contentsEnabled; }
+        set
+        {
+            this.m_contentsEnabled = value;
+            this.OnContentsEnabledChanged(EventArgs.Empty);
+        }
+    }
+
+    /// &lt;summary&gt;
+    /// The text associated with the control.
+    /// &lt;/summary&gt;
+    public override string Text
+    {
+        get { return this.m_checkBox.Text; }
+        set { this.m_checkBox.Text = value; }
+    }
+
+    /// &lt;summary&gt;
+    /// Gets or sets a value indicating how a CheckGroupBox
+    /// should behave when its CheckBox is in the checked state.
+    /// &lt;/summary&gt;
+    [Category(&quot;Behavior&quot;)]
+    [DefaultValue(CheckGroupBoxCheckAction.Enable)]
+    public CheckGroupBoxCheckAction CheckAction
+    {
+        get { return this.m_checkAction; }
+        set
+        {
+            this.m_checkAction = value;
+            this.OnCheckedChanged(EventArgs.Empty);
+        }
+    }
+
+    /// &lt;summary&gt;
+    /// Gets the underlying CheckBox control contained
+    /// in the CheckGroupBox control.
+    /// &lt;/summary&gt;
+    [Category(&quot;Misc&quot;)]
+    public CheckBox CheckBox
+    {
+        get { return this.m_checkBox; }
+    }
+    #endregion
+
+
+
+    #region Event Handling
+    /// &lt;summary&gt;
+    /// CheckGroupBox.CheckBox CheckedChanged event.
+    /// &lt;/summary&gt;
+    /// &lt;param name=&quot;e&quot;&gt;&lt;/param&gt;
+    protected virtual void OnCheckedChanged(EventArgs e)
+    {
+        if (this.m_checkAction != CheckGroupBoxCheckAction.None)
+        {
+            // Toggle action depending on the value of checkAction.
+            //   The ^ means a xor operation. The xor operation
+            //   acts as a inversor, inverting the second operand
+            //   whenever the first operand is true.
+
+            this.ContentsEnabled =
+                (this.m_checkAction == CheckGroupBoxCheckAction.Disable)
+                 ^ this.m_checkBox.Checked;
+        }
+    }
+
+    /// &lt;summary&gt;
+    /// ContentsEnabled Changed event.
+    /// &lt;/summary&gt;
+    /// &lt;param name=&quot;e&quot;&gt;&lt;/param&gt;
+    protected virtual void OnContentsEnabledChanged(EventArgs e)
+    {
+        this.SuspendLayout();
+        foreach (Control control in this.Controls)
+        {
+            if (control != this.m_checkBox)
+            {
+                // Set action for every control, except for
+                //  the CheckBox, which should remain intact.
+                control.Enabled = this.m_contentsEnabled;
+            }
+        }
+        this.ResumeLayout(true);
+    }
+
+    private void CheckBox_CheckedChanged(object sender, EventArgs e)
+    {
+        this.OnCheckedChanged(e);
+    }
+    #endregion
+
+
+}
+</code></pre><p>}</p></blockquote><p>As usual, just create a new empty class inside your project and copy & paste this code inside it. Press F6 to build your current solution and then you&rsquo;ll be able to select <em>CheckGroupBox</em> using the Toolbox of the <a href=http://en.wikipedia.org/wiki/Microsoft_Visual_Studio#Designer><em>Visual Designer Editor</em></a> of <a href=http://en.wikipedia.org/wiki/Microsoft_Visual_Studio><em>Visual Studio</em></a>. Feel free to change the namespace name (or anything else) if you wish.</p></article></main><footer class=colophon><p>© 2008–2020 César De Souza · crsouza.com — sample build for layout review.</p></footer></div></body></html>

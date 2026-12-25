@@ -1,0 +1,32 @@
+/* CSS Document */
+
+
+#popitmenu
+{
+	position: absolute;
+	background-color: white;
+	border:1px solid black;
+	font: normal 10px Verdana;
+	line-height: 18px;
+	z-index: 100;
+	visibility: hidden;
+	filter:alpha(opacity=80);
+  	-moz-opacity:0.8;
+  	opacity: 0.8;  
+}
+
+#popitmenu a
+{
+	text-decoration: none;
+	padding-left: 6px;
+	color: black;
+	display: block;
+
+}
+
+#popitmenu a:hover{
+	/*hover background color*/
+	background-color: #DD6666;
+}
+
+
